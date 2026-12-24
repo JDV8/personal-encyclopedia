@@ -71,4 +71,4 @@ Exponentiating makes every entry strictly positive; dividing by the sum guarante
 ## Where this leads
 
 - Next: [Information theory, entropy, and cross-entropy](05-information-theory-entropy-and-cross-entropy.md)
-- Related: [Loss functions and empirical risk](../machine-learning/01-learning-from-data/02-loss-functions-and-empirical-risk.md), [Decoding and sampling strategies](../machine-learning/large-language-models/05-inference-and-systems/02-decoding-and-sampling-strategies.md), [Distributions](../../science/research-methods/reading-research/02-statistics/01-distributions.md) in the reading-research course
+- Related: [Loss functions and empirical risk](../machine-learning/01-learning-from-data/02-loss-functions-and-empirical-risk.md), [Decoding and sampling strategies](../machine-learning/large-language-models/05-inference-and-systems/02-decoding-and-sampling-strategies.md), [Distributions](../../science/research-methods/reading-research/02-statistics/03-distributions.md) in the reading-research course

@@ -90,6 +90,14 @@ personal-encyclopedia/
         05-anatomy-of-a-paper/ … 07-publishing/   Papers, integrity, replication, peer review
         08-funding-and-conflicts/   Who pays, COI evidence, disclosure, weighing without ad hominem
         09-from-lab-to-headline/ 10-case-studies/ 11-practice/   News, surrogates, cases, worked examples
+  computer-science/
+    foundations/       Vectors, matrices, calculus, probability, Shannon entropy, floats & GPUs
+    machine-learning/
+      01-learning-from-data/   Models, loss, gradient descent, autograd (micrograd), AdamW, regularization
+      02-neural-networks/      MLPs, activations, normalization, residuals, n-grams, RNNs/WaveNet (makemore), embeddings
+      large-language-models/   9 sections: tokenization, Transformer, pretraining, post-training/RL, inference systems,
+                               capabilities & interpretability, history, 24 paper & Karpathy lecture overviews, 8 pioneers
+    glossary/          162 entries in five topical folders
 ```
 
 Start here:
@@ -101,6 +109,7 @@ Start here:
 5. [Science](science/README.md) — the [reading scientific research course](science/research-methods/reading-research/README.md): statistics, study designs, causation, the anatomy of a paper, research integrity, peer review, funding and conflicts of interest, case studies and a step-by-step checklist, with its [glossary](science/research-methods/reading-research/glossary/README.md).
 
 6. [Medicine](medicine/README.md) — foundations in [microbiology](medicine/microbiology/README.md), [immunology](medicine/immunology/README.md) and [epidemiology](medicine/epidemiology/README.md), then the [vaccines course](medicine/immunology/vaccines/README.md) (how vaccines work, regulation, diseases, history, schedules, adverse events, controversies, litigation and compensation, public health and ethics, people), with its [glossary](medicine/glossary/README.md).
+7. [Computer science](computer-science/README.md) — mathematical and hardware [foundations](computer-science/foundations/README.md), [machine learning](computer-science/machine-learning/README.md) (autograd, neural networks, sequence models), and the [Large Language Models course](computer-science/machine-learning/large-language-models/README.md) (tokenization, Transformers, pretraining, post-training/RL, inference systems, interpretability, history, landmark papers, Andrej Karpathy's YouTube lectures, and pioneers), with its [glossary](computer-science/glossary/README.md).
 
 Future topics should be added as new branches of this tree (for example `engineering/mechanical/…`), not as loose files at the root.
 
@@ -114,3 +123,4 @@ Future topics should be added as new branches of this tree (for example `enginee
 - Burton G. Malkiel, *A Random Walk Down Wall Street* (Beginner). A first book for the finance branch under economics.
 - Trisha Greenhalgh, *How to Read a Paper* (Beginner). A first book for the reading-research course under science.
 - Philipp Dettmer, *Immune* (Beginner). A first book for the medicine branch, before the vaccines course.
+- Sebastian Raschka, *Build a Large Language Model (From Scratch)* (Intermediate), paired with Andrej Karpathy's [*Neural Networks: Zero to Hero*](https://karpathy.ai/zero-to-hero.html) (Beginner–Intermediate) for the computer science and LLM branch.
